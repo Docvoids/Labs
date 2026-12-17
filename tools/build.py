@@ -1,7 +1,7 @@
 from pathlib import Path
 import argparse, shutil, subprocess, re, os
 R=Path(__file__).resolve().parents[1]
-p=argparse.ArgumentParser();p.add_argument('lab',type=int,choices=range(1,3));p.add_argument('--hz',type=int,choices=[1000,200],default=1000);a=p.parse_args();n=a.lab
+p=argparse.ArgumentParser();p.add_argument('lab',type=int,choices=range(1,4));p.add_argument('--hz',type=int,choices=[1000,200],default=1000);a=p.parse_args();n=a.lab
 base=R/'firmware'; work=R/'.work'/f'lab{n}'; out=R/'build';
 if not (base/'Core/Src/main.c').is_file() or not (base/'Makefile').is_file():raise SystemExit('Generate CubeMX Makefile project into firmware/ first (see README.md).')
 out.mkdir(exist_ok=True)
