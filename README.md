@@ -6,3 +6,13 @@
 
 ## Порядок роботи
 Основна гілка — main. Для кожної роботи передбачено окрему гілку work/lrN і Pull Request до main.
+
+## Збірка у Windows PowerShell
+Запусти Docker Desktop у режимі Linux. Відкрий корінь проєкту з доданим firmware/ та всіма підключеними підмодулями.
+
+```powershell
+git submodule update --init
+docker build -t labs docker
+docker run --rm -v "$($PWD.Path):/workspace" -w /workspace labs python3 tools/test.py
+docker run --rm -v "$($PWD.Path):/workspace" -w /workspace labs python3 tools/build.py 1
+```

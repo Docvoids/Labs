@@ -1,0 +1,9 @@
+flowchart TD
+  ORCH[Selected lab orchestration] --> PRODUCT[App product and CLI]
+  ORCH --> DEV[Devices MPU driver]
+  ORCH --> BSP[Platform board]
+  DEV --> BUS[Bus interface]
+  BSP --> BUS
+  BSP --> HAL[CubeMX HAL and CMSIS]
+  TEST[Host tests] --> DEV
+  TEST --> PRODUCT
