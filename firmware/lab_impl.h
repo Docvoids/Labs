@@ -59,4 +59,3 @@ static void Lab_Run(void) {
     }
 }
 #endif
-
