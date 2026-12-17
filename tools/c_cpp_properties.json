@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "name": "labs",
+      "compilerPath": "",
+      "includePath": [
+        "${workspaceFolder}/firmware/Core/Inc",
+        "${workspaceFolder}/firmware/Drivers/**",
+        "${workspaceFolder}/firmware",
+        "${workspaceFolder}/firmware/App",
+        "${workspaceFolder}/firmware/Platform",
+        "${workspaceFolder}/firmware/Devices",
+        "${workspaceFolder}/.local/gcc",
+        "${workspaceFolder}/.local/newlib",
+        "${workspaceFolder}/firmware/Middlewares/FreeRTOS/include",
+        "${workspaceFolder}/firmware/Middlewares/FreeRTOS/portable/GCC/ARM_CM0",
+        "${workspaceFolder}/firmware/Middlewares/qpc/include",
+        "${workspaceFolder}/firmware/Middlewares/qpc/ports/freertos"
+      ],
+      "defines": [
+        "STM32C031xx",
+        "USE_HAL_DRIVER",
+        "LAB=1",
+        "LABS_HZ=1000"
+      ],
+      "cStandard": "c11",
+      "intelliSenseMode": "linux-gcc-arm"
+    }
+  ],
+  "version": 4
+}
