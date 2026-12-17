@@ -1,0 +1,40 @@
+hello from STM32 LAB3
+I2C WAIT-STOP reg=0x6B try=1 hal=3 err=0x00000020 ISR=0x00008003 SCL=0 SDA=0
+I2C recovered reg=0x6B
+I2C CFG reg=0x6B before=0x40 now=0x00 VERIFIED
+I2C CFG reg=0x1C before=0x00 now=0x00 UNCHANGED
+SELF imu=0 adc=0
+SAMPLE t=46 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+tick 1 t=1002
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+tick 2 t=2002
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+ERR command
+tick 3 t=3002
+ERR command
+ERR command

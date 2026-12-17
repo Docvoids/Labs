@@ -1,0 +1,30 @@
+LAB3 S3 | docs\metrics\lab3_S3_20261217_194649.log | 2026-12-17T19:46:49
+Burst profile: 8 STATUS commands per 0.1 s of host time, target. RESET has no ACK.
+Git HEAD: 404a71350e732b8915e802856ac5646a46e53983
+S1 handshake OK
+SCENARIO S3 confirmed
+DUMP DONE confirmed
+START S3: press and release ARM / DISARM during transfers.
+S3 5.0/60s  dumps=6  BUTTON=8  ERR=61
+S3 10.0/60s  dumps=11  BUTTON=16  ERR=116
+S3 15.0/60s  dumps=16  BUTTON=27  ERR=173
+S3 20.0/60s  dumps=21  BUTTON=38  ERR=232
+S3 25.0/60s  dumps=26  BUTTON=47  ERR=287
+S3 30.0/60s  dumps=31  BUTTON=60  ERR=348
+S3 35.0/60s  dumps=36  BUTTON=69  ERR=409
+S3 40.0/60s  dumps=41  BUTTON=77  ERR=467
+S3 45.0/60s  dumps=46  BUTTON=87  ERR=530
+S3 50.0/60s  dumps=51  BUTTON=92  ERR=588
+S3 55.0/60s  dumps=56  BUTTON=100  ERR=646
+S3 60.0/60s  dumps=61  BUTTON=108  ERR=708
+LOAD END: firmware=60030ms host=60.08s bursts=586 BUTTON=108
+MISSED n=421 RX_OVERRUN n=0
+S3 totals: DUMP DONE=62 BUTTON=110 ERR command=708
+UART and CSV saved. Check the VCD and timing before accepting the run.
+STOP WOKWI NOW. Waiting up to 120 s for a fresh wokwi.vcd ...
+VCD copied: docs\captures\lab3_S3_20261217_194649.vcd
+button_to_LED (includes debounce; inspect unmatched/bounce manually): n=82 min_us=30085.57 avg_us=351301.58 max_us=498631.98
+SCL periods (only 5���20 us candidates): n=168124 min_us=10.00 avg_us=10.00 max_us=18.25
+ADC marker high: n=1919 min_us=77.67 avg_us=80.45 max_us=80.60
+Check button/LED pairs and unpaired presses manually in PulseView.
+DONE: lab3_S3_20261217_194649

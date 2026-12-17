@@ -1,0 +1,5 @@
+source,metric,n,min_us,avg_us,max_us
+lab3_S1_20261217_170400.log,sample,2924,1095,1098,1100
+lab3_S1_20261217_170400.log,jitter,2924,0,999,2000
+lab3_S1_20261217_170400.log,loop,29180,1999,2104,4001
+lab3_S1_20261217_170400.log,dump,0,0,0,0

@@ -1,0 +1,3 @@
+button_to_LED (includes debounce; inspect unmatched/bounce manually): n=54 min_us=32250.88 avg_us=394403.57 max_us=499962.45
+SCL periods (only 5–20 us candidates): n=178341 min_us=10.00 avg_us=10.00 max_us=18.25
+ADC marker high: n=2053 min_us=77.38 avg_us=80.99 max_us=81.10
