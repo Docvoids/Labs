@@ -20,8 +20,6 @@ int __io_putchar(int ch) {
     uint8_t c = (uint8_t)ch;
     return HAL_UART_Transmit(&huart2, &c, 1, 100) == HAL_OK ? ch : EOF;
 }
-/* LR1: use the actual identity read as the presence test. No separate
- * address-only transfer. Preserve the first failure before any recovery. */
 static void lr1_i2c_error(const char *stage, HAL_StatusTypeDef status) {
     uint32_t err = hi2c1.ErrorCode;
     uint32_t isr = hi2c1.Instance->ISR;
@@ -33,27 +31,34 @@ static void lr1_i2c_error(const char *stage, HAL_StatusTypeDef status) {
              stage, reason, (unsigned long)err, (unsigned long)isr, scl, sda);
 }
 
-static HAL_StatusTypeDef probe_mpu(void) {
+/* Wokwi LR1: select the register with a STOP, then read one byte
+ * in a second transaction. Check the returned byte on every poll. */
+static HAL_StatusTypeDef lr1_read_id(uint8_t *id) {
     const uint16_t addr = (uint16_t)(0x68u << 1);
-    uint8_t reg = 0x75u, id = 0;
-    HAL_StatusTypeDef status;
-    /* First try a combined transaction with repeated START. */
-    status = HAL_I2C_Mem_Read(&hi2c1, addr, reg, I2C_MEMADD_SIZE_8BIT,
-                              &id, 1, 50);
-    if (status != HAL_OK) {
-        lr1_i2c_error("MEM", status);
-        /* LR1 uses blocking I2C only. Reset the peripheral once, then try
-         * a register write and a separate read, each with its own STOP. */
-        status = HAL_I2C_DeInit(&hi2c1);
-        if (status != HAL_OK) { lr1_i2c_error("DEINIT", status); return status; }
-        status = HAL_I2C_Init(&hi2c1);
-        if (status != HAL_OK) { lr1_i2c_error("INIT", status); return status; }
+    uint8_t reg = 0x75u;
+    HAL_StatusTypeDef s = HAL_I2C_Master_Transmit(&hi2c1, addr, &reg, 1, 50);
+    if (s != HAL_OK) {
+        lr1_i2c_error("TX", s);
+        return s;
+    }
+    s = HAL_I2C_Master_Receive(&hi2c1, addr, id, 1, 50);
+    if (s != HAL_OK) lr1_i2c_error("RX", s);
+    return s;
+}
+
+static HAL_StatusTypeDef probe_mpu(void) {
+    uint8_t id = 0;
+    HAL_StatusTypeDef s = lr1_read_id(&id);
+    if (s != HAL_OK) {
+        /* Only one retry on transport failure. LR1 is single-threaded. */
+        s = HAL_I2C_DeInit(&hi2c1);
+        if (s != HAL_OK) { lr1_i2c_error("DEINIT", s); return s; }
+        s = HAL_I2C_Init(&hi2c1);
+        if (s != HAL_OK) { lr1_i2c_error("INIT", s); return s; }
         HAL_Delay(2);
-        status = HAL_I2C_Master_Transmit(&hi2c1, addr, &reg, 1, 50);
-        if (status != HAL_OK) { lr1_i2c_error("TX", status); return status; }
-        status = HAL_I2C_Master_Receive(&hi2c1, addr, &id, 1, 50);
-        if (status != HAL_OK) { lr1_i2c_error("RX", status); return status; }
-        log_uart("I2C: fallback TX/RX completed\r\n");
+        s = lr1_read_id(&id);
+        if (s != HAL_OK) return s;
+        log_uart("I2C: recovered after retry\r\n");
     }
     log_uart("I2C: ACK 0x68 WHO_AM_I=0x%02X %s\r\n",
              (unsigned)id, id == 0x68u ? "OK" : "BAD ID");
@@ -72,7 +77,7 @@ static void Lab_Run(void) {
     Debounce button = {0, 0, last};
     uint8_t armed = 0;
     log_uart("hello from STM32\r\n");
-    log_uart("LAB1 I2C diagnostic v1\r\n");
+    log_uart("LAB1 I2C TX/RX v2\r\n");
     log_uart("LAB1: UART2 115200 8N1; I2C1; ADC1; GPIO\r\n");
     log_uart("HAL init completed; SYSCLK=%lu Hz\r\n", (unsigned long)HAL_RCC_GetSysClockFreq());
     (void)probe_mpu();
