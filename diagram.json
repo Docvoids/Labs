@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "author": "labs",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu",
+      "top": -50,
+      "left": 340,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": 110,
+      "left": 340,
+      "attrs": {
+        "value": "512"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 210,
+      "left": 340,
+      "attrs": {
+        "color": "green",
+        "label": "ARM / DISARM"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "la",
+      "top": -145,
+      "left": 340,
+      "attrs": {
+        "channelNames": "SCL,SDA,UART,Button,LED,ADC,Controller,Sensor"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -90,
+      "left": 240,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -90,
+      "left": 280,
+      "attrs": {
+        "value": "4700"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "nucleo:3V3.1",
+      "imu:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.3",
+      "imu:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "imu:SCL",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "imu:SDA",
+      "green",
+      []
+    ],
+    [
+      "nucleo:GND.3",
+      "imu:AD0",
+      "black",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "pot:VCC",
+      "red",
+      []
+    ],
+    [
+      "nucleo:GND.3",
+      "pot:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:PA0",
+      "pot:SIG",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "btn:1.l",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:GND.3",
+      "btn:2.l",
+      "black",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "nucleo:PB8",
+      "la:D0",
+      "blue",
+      []
+    ],
+    [
+      "nucleo:PB9",
+      "la:D1",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA2",
+      "la:D2",
+      "orange",
+      []
+    ],
+    [
+      "nucleo:PA4",
+      "la:D3",
+      "purple",
+      []
+    ],
+    [
+      "nucleo:PA5",
+      "la:D4",
+      "yellow",
+      []
+    ],
+    [
+      "nucleo:GND.3",
+      "la:GND",
+      "black",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "r1:1",
+      "red",
+      []
+    ],
+    [
+      "r1:2",
+      "nucleo:PB8",
+      "green",
+      []
+    ],
+    [
+      "nucleo:3V3.1",
+      "r2:1",
+      "red",
+      []
+    ],
+    [
+      "r2:2",
+      "nucleo:PB9",
+      "green",
+      []
+    ],
+    [
+      "nucleo:PA6",
+      "la:D5",
+      "cyan",
+      []
+    ],
+    [
+      "nucleo:PA7",
+      "la:D6",
+      "violet",
+      []
+    ],
+    [
+      "nucleo:PA8",
+      "la:D7",
+      "blue",
+      []
+    ]
+  ],
+  "dependencies": {},
+  "serialMonitor": {
+    "display": "always"
+  }
+}

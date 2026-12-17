@@ -1,0 +1,6 @@
+[wokwi]
+version = 1
+firmware = 'build/firmware.elf'
+elf = 'build/firmware.elf'
+
+rfc2217ServerPort = 4000
