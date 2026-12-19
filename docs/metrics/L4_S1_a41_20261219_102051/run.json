@@ -1,0 +1,23 @@
+{
+  "lab": 4,
+  "profile": "normal",
+  "hz": 1000,
+  "exp": 0,
+  "ctrl_words": 208,
+  "sha256": "d8b72b1f810a39de9ef9a57444fa488d5133a6d4446e9e747ff608e65f46ffcc",
+  "compiler": "10.3.1",
+  "commit": "4d65c766f00502b8725369d7fd340bf15135658d",
+  "local_changes": "?? firmware/Middlewares/\n?? tools/lr4/kernel.sha256\n",
+  "cap": 6000000,
+  "fault": false,
+  "long": false,
+  "label": "a41",
+  "diagram": "fe6002d7def17d8a78134054307587d03b47fabafb0d8d03544fdd3cd135890b",
+  "mode": "S1",
+  "seconds": 60,
+  "interval": 100,
+  "batch": 8,
+  "paced": false,
+  "finished": false,
+  "started": "20261219_102051"
+}
