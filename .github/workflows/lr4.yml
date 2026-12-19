@@ -1,0 +1,15 @@
+name: labs-lr4
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify-lr4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: docker build -t labs docker
+      - run: docker run --rm -v "$PWD:/workspace" -w /workspace labs python3 tools/test.py
+      - run: docker run --rm -v "$PWD:/workspace" -w /workspace labs python3 tools/lr4/test.py
+      - run: docker run --rm -v "$PWD:/workspace" -w /workspace labs python3 tools/build4.py normal
