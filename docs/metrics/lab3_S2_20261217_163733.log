@@ -1,0 +1,153 @@
+tick 7 t=7006
+ERR command
+SCENARIO S2
+tick 8 t=8006
+SAMPLE t=8008 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 9 t=9007
+SAMPLE t=9008 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+ERR command
+tick 10 t=10007
+SAMPLE t=10009 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 11 t=11008
+SAMPLE t=11010 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 12 t=12008
+SAMPLE t=12010 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 13 t=13009
+SAMPLE t=13011 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 14 t=14009
+SAMPLE t=14011 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+ERR command
+tick 15 t=15009
+SAMPLE t=15011 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 16 t=16009
+SAMPLE t=16011 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 17 t=17010
+SAMPLE t=17012 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 18 t=18010
+SAMPLE t=18012 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 19 t=19011
+SAMPLE t=19013 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+ERR command
+tick 20 t=20012
+SAMPLE t=20014 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 21 t=21013
+SAMPLE t=21015 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 22 t=22013
+SAMPLE t=22015 imu=0 x=0 y=0 z=1000 adc=0 mv=1652
+tick 23 t=23014
+SAMPLE t=23016 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 24 t=24015
+SAMPLE t=24017 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 25 t=25015
+SAMPLE t=25017 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+ERR command
+tick 26 t=26015
+SAMPLE t=26017 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 27 t=27015
+SAMPLE t=27017 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 28 t=28016
+SAMPLE t=28018 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 29 t=29016
+SAMPLE t=29018 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 30 t=30017
+SAMPLE t=30019 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+ERR command
+tick 31 t=31018
+SAMPLE t=31021 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 32 t=32019
+SAMPLE t=32021 imu=0 x=0 y=0 z=1000 adc=0 mv=429
+tick 33 t=33019
+SAMPLE t=33021 imu=0 x=0 y=0 z=1000 adc=0 mv=2174
+ALARM mask=2 t=33143
+tick 34 t=34020
+SAMPLE t=34022 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+tick 35 t=35020
+SAMPLE t=35022 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+ERR command
+tick 36 t=36020
+SAMPLE t=36022 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+tick 37 t=37020
+SAMPLE t=37022 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+tick 38 t=38021
+SAMPLE t=38023 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+tick 39 t=39021
+SAMPLE t=39023 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+tick 40 t=40022
+SAMPLE t=40024 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+ERR command
+tick 41 t=41023
+SAMPLE t=41025 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+tick 42 t=42024
+SAMPLE t=42026 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+tick 43 t=43024
+SAMPLE t=43026 imu=0 x=0 y=0 z=1000 adc=0 mv=3300
+tick 44 t=44025
+SAMPLE t=44027 imu=0 x=0 y=0 z=1000 adc=0 mv=1784
+tick 45 t=45025
+SAMPLE t=45027 imu=0 x=0 y=0 z=1000 adc=0 mv=1700
+STAT name=sample n=2168 min_us=1083 avg_us=1096 max_us=1107
+STAT name=jitter n=2168 min_us=0 avg_us=1056 max_us=31000
+STAT name=loop n=21570 min_us=1999 avg_us=2117 max_us=51000
+STAT name=dump n=0 min_us=0 avg_us=0 max_us=0
+MISSED n=1 RX_OVERRUN n=0
+tick 46 t=46026
+SAMPLE t=46028 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 47 t=47028
+SAMPLE t=47030 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 48 t=48029
+SAMPLE t=48031 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 49 t=49029
+SAMPLE t=49031 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 50 t=50030
+SAMPLE t=50032 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+ERR command
+tick 51 t=51031
+SAMPLE t=51033 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 52 t=52032
+SAMPLE t=52034 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 53 t=53032
+SAMPLE t=53034 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 54 t=54033
+SAMPLE t=54035 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 55 t=55033
+SAMPLE t=55035 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+STAT name=sample n=2658 min_us=1083 avg_us=1097 max_us=1107
+STAT name=jitter n=2658 min_us=0 avg_us=1066 max_us=31000
+STAT name=loop n=26437 min_us=1999 avg_us=2118 max_us=51000
+STAT name=dump n=0 min_us=0 avg_us=0 max_us=0
+MISSED n=2 RX_OVERRUN n=0
+tick 56 t=56036
+SAMPLE t=56039 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 57 t=57036
+SAMPLE t=57038 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 58 t=58036
+SAMPLE t=58038 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 59 t=59037
+SAMPLE t=59039 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 60 t=60037
+SAMPLE t=60039 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 61 t=61038
+SAMPLE t=61040 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+ERR command
+tick 62 t=62039
+SAMPLE t=62041 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 63 t=63040
+SAMPLE t=63042 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 64 t=64040
+SAMPLE t=64042 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 65 t=65041
+SAMPLE t=65043 imu=0 x=0 y=0 z=1000 adc=0 mv=1625
+tick 66 t=66041
+SAMPLE t=66043 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+ERR command
+tick 67 t=67042
+SAMPLE t=67044 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 68 t=68043
+SAMPLE t=68045 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+ERR command
+tick 69 t=69044
+SAMPLE t=69047 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+tick 70 t=70044
+SAMPLE t=70046 imu=0 x=0 y=0 z=1000 adc=0 mv=0
+SCENARIO S1
+tick 71 t=71044

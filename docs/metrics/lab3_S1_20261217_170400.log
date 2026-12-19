@@ -1,0 +1,67 @@
+SCENARIO S1
+tick 6 t=6006
+tick 7 t=7007
+tick 8 t=8008
+tick 9 t=9008
+tick 10 t=10009
+tick 11 t=11009
+tick 12 t=12010
+tick 13 t=13010
+tick 14 t=14012
+tick 15 t=15013
+tick 16 t=16013
+tick 17 t=17015
+tick 18 t=18016
+tick 19 t=19016
+tick 20 t=20018
+tick 21 t=21019
+tick 22 t=22019
+tick 23 t=23021
+tick 24 t=24022
+tick 25 t=25022
+tick 26 t=26024
+tick 27 t=27025
+tick 28 t=28025
+tick 29 t=29027
+tick 30 t=30028
+tick 31 t=31028
+tick 32 t=32030
+tick 33 t=33031
+tick 34 t=34031
+tick 35 t=35033
+tick 36 t=36034
+tick 37 t=37034
+tick 38 t=38036
+tick 39 t=39037
+tick 40 t=40037
+tick 41 t=41039
+tick 42 t=42040
+tick 43 t=43040
+tick 44 t=44042
+tick 45 t=45043
+tick 46 t=46043
+tick 47 t=47045
+tick 48 t=48046
+tick 49 t=49046
+tick 50 t=50048
+tick 51 t=51049
+tick 52 t=52049
+tick 53 t=53051
+tick 54 t=54052
+tick 55 t=55052
+tick 56 t=56054
+tick 57 t=57055
+tick 58 t=58055
+tick 59 t=59057
+tick 60 t=60058
+tick 61 t=61058
+tick 62 t=62060
+tick 63 t=63061
+tick 64 t=64061
+tick 65 t=65063
+tick 66 t=66064
+STAT name=sample n=2924 min_us=1095 avg_us=1098 max_us=1100
+STAT name=jitter n=2924 min_us=0 avg_us=999 max_us=2000
+STAT name=loop n=29180 min_us=1999 avg_us=2104 max_us=4001
+STAT name=dump n=0 min_us=0 avg_us=0 max_us=0
+MISSED n=0 RX_OVERRUN n=0

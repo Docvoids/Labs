@@ -1,0 +1,29 @@
+LAB3 S2: lab3_S2_20261217_172159 | RESET has no ACK in this firmware.
+Git HEAD: 404a71350e732b8915e802856ac5646a46e53983
+S1 + STATS probe OK. Resetting counters before S2.
+SCENARIO S2 confirmed. Move the potentiometer, watch mv, then return it to the middle.
+STATUS at ~5 s host intervals. No DUMP and no button presses.
+S2: 10 / 60 s
+S2: 20 / 60 s
+S2: 30 / 60 s
+S2: 40 / 60 s
+S2: 50 / 60 s
+S2: 60 / 60 s
+STATUS requests sent=12 (periodic SAMPLE also runs independently)
+Host duration=60.04s  tick span=60031ms
+LOG: docs\metrics\lab3_S2_20261217_172159.log
+STAT lines=4  ERR command=0
+SAMPLE rows=73  mv first=1625 min=0 max=3300 last=1577  high alarms=2
+Visible tick span=60031 ms. MISSED=0 RX_OVERRUN=0
+sample n=2921 min_us=1083 avg_us=1096 max_us=1111
+jitter n=2921 min_us=0 avg_us=1061 max_us=9000
+loop n=29021 min_us=1999 avg_us=2119 max_us=11000
+dump n=0 min_us=0 avg_us=0 max_us=0
+CSV READY: docs\metrics\lab3_S2_20261217_172159.csv
+STOP WOKWI NOW. Waiting up to 120 s for a fresh wokwi.vcd ...
+VCD copied: docs\captures\lab3_S2_20261217_172159.vcd
+button_to_LED (includes debounce; inspect unmatched/bounce manually): no samples
+SCL periods (only 5?20 us candidates): n=272040 min_us=10.00 avg_us=10.00 max_us=18.25
+ADC marker high: n=3356 min_us=64.90 avg_us=79.00 max_us=83.10
+In S2, button_to_LED: no samples is expected.
+DONE: lab3_S2_20261217_172159

@@ -1,0 +1,3 @@
+https://github.com/FreeRTOS/FreeRTOS-Kernel/tree/V11.1.0
+V11.1.0 dbf70559b27d39c1fdb68dfb9a32140b6a6777a0
+Unmodified source subset: include, tasks, queue, list, ARM_CM0, heap_4. MIT, see LICENSE.md.

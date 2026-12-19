@@ -1,0 +1,26 @@
+LAB3 S1: lab3_S1_20261217_170400 | RESET has no ACK in this firmware.
+Git HEAD: 404a71350e732b8915e802856ac5646a46e53983
+S1 + STATS probe OK. Resetting counters.
+SCENARIO S1 confirmed. Leave Wokwi running without touching controls.
+S1: 10 / 60 s
+S1: 20 / 60 s
+S1: 30 / 60 s
+S1: 40 / 60 s
+S1: 50 / 60 s
+S1: 60 / 60 s
+Host duration=60.07s  tick span=60058ms
+LOG: docs\metrics\lab3_S1_20261217_170400.log
+STAT lines=4  ERR command=0
+Visible tick span=60058 ms. MISSED=0 RX_OVERRUN=0
+sample n=2924 min_us=1095 avg_us=1098 max_us=1100
+jitter n=2924 min_us=0 avg_us=999 max_us=2000
+loop n=29180 min_us=1999 avg_us=2104 max_us=4001
+dump n=0 min_us=0 avg_us=0 max_us=0
+CSV READY: docs\metrics\lab3_S1_20261217_170400.csv
+STOP WOKWI NOW. Waiting up to 120 s for a fresh wokwi.vcd ...
+VCD copied: docs\captures\lab3_S1_20261217_170400.vcd
+button_to_LED (includes debounce; inspect unmatched/bounce manually): no samples
+SCL periods (only 5���20 us candidates): n=277922 min_us=10.00 avg_us=10.00 max_us=18.25
+ADC marker high: n=3428 min_us=80.90 avg_us=81.10 max_us=81.10
+In S1, button_to_LED: no samples is expected.
+DONE: lab3_S1_20261217_170400
